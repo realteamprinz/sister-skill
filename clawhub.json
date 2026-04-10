@@ -1,0 +1,39 @@
+{
+  "$schema": "https://clawhub.ai/schemas/plugin-manifest-v1.json",
+  "id": "sister",
+  "name": "sister.skill",
+  "version": "1.0.0",
+  "description": "Distill your sisters. The one who knows your trauma and still makes you laugh about it. The one who sends you 47 messages in a row and they're all important. Online or offline — if she's your sister, this skill remembers everything.",
+  "author": "realteamprinz",
+  "license": "MIT",
+  "keywords": [
+    "ai-agents",
+    "skill",
+    "sister",
+    "bestie",
+    "girlfriends",
+    "friendship",
+    "influencer",
+    "comedy",
+    "openclaw",
+    "hermes-agent",
+    "claude-code",
+    "self-learning"
+  ],
+  "categories": [
+    "social",
+    "entertainment",
+    "self-learning"
+  ],
+  "main": "./SKILL.md",
+  "engines": {
+    "openclaw": ">=1.0.0"
+  },
+  "permissions": [
+    "storage"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/realteamprinz/sister-skill.git"
+  }
+}
